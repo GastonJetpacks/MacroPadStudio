@@ -6,6 +6,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [Unreleased]
+
+### Fixed
+
+- **`model: ch57x` rejected by ch57x-keyboard-tool 1.8** — the 12 presets in `presets/examples-multikey/` failed validation because the tool now only accepts `ch57x-1` / `ch57x-2` / `ch57x-3`. The line was removed from those presets (the other 382 never had it and rely on auto-detection), the GUI's YAML builder no longer emits it by default, and the schema examples in `docs/GUIDE.md` were updated to match. `scripts/verify.sh` now reports 394 passed / 0 failed.
+
+---
+
 ## [2.0.0] — 2026
 
 ### Added

@@ -197,7 +197,6 @@ A drop-down at the top of the window lists detected devices. Auto-detection runs
 Every preset is a self-contained YAML file. The schema for a 3×3 device with 2 knobs and 2 layers is:
 
 ```yaml
-model: ch57x
 orientation: normal
 rows: 3
 columns: 3
@@ -409,7 +408,6 @@ Pads with more keys use the same YAML schema, extended with additional rows and 
 ### 6-key (3×2 + 1 knob) example
 
 ```yaml
-model: ch57x
 orientation: normal
 rows: 3
 columns: 2

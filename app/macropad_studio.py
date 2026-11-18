@@ -354,7 +354,7 @@ def _q(v):
 
 
 def build_yaml(rows, columns, knobs, layers, orientation="normal",
-               model="ch57x"):
+               model=None):
     """
     Compose YAML text for an arbitrary geometry with N layers.
 
@@ -364,7 +364,8 @@ def build_yaml(rows, columns, knobs, layers, orientation="normal",
             {"buttons": rows x columns grid of token strings,
              "knobs":   list of {"ccw","press","cw"} dicts}
         orientation : one of normal|upsidedown|clockwise|counterclockwise
-        model : device model string (default "ch57x")
+        model : optional device model string; omitted by default so the
+                tool auto-detects (ch57x-keyboard-tool 1.8 rejects "ch57x")
 
     Sequences (comma-separated) and delays ("<ms>") inside the token strings
     are preserved verbatim. Quoting is kept safe for the YAML parser.
